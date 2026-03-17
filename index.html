@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TNE Demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="bg-black text-white p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">TNE</h1>
+    <nav>
+      <a href="#home" class="px-3">Home</a>
+      <a href="#shop" class="px-3">Shop</a>
+      <a href="#events" class="px-3">Events</a>
+      <a href="#blog" class="px-3">Blog</a>
+      <a href="#contact" class="px-3">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="bg-gray-800 text-white p-12 text-center">
+    <h2 class="text-4xl font-bold mb-4">Welcome to TNE</h2>
+    <p class="text-xl">Dulcé, Smoke Shop & Events all in one place</p>
+    <button class="mt-6 px-6 py-3 bg-yellow-500 text-black font-bold rounded">Explore Now</button>
+  </section>
+
+  <!-- Shop -->
+  <section id="shop" class="p-12">
+    <h2 class="text-3xl font-bold mb-6">Shop</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Dulcé Product Placeholder -->
+      <div class="bg-white p-4 rounded shadow">
+        <img src="images/placeholder.png" alt="Product" class="mb-4">
+        <h3 class="font-bold text-xl">Dulcé Cookie</h3>
+        <p class="text-gray-700">Delicious chocolate chip cookie.</p>
+        <p class="font-bold mt-2">KES 150</p>
+        <button class="mt-2 px-4 py-2 bg-black text-white rounded">Add to Cart</button>
+      </div>
+      <!-- Smoke Shop Product Placeholder -->
+      <div class="bg-white p-4 rounded shadow">
+        <img src="images/placeholder.png" alt="Product" class="mb-4">
+        <h3 class="font-bold text-xl">Vape Kit</h3>
+        <p class="text-gray-700">High-quality vape starter kit.</p>
+        <p class="font-bold mt-2">KES 3500</p>
+        <button class="mt-2 px-4 py-2 bg-black text-white rounded">Add to Cart</button>
+      </div>
+      <!-- Another Product Placeholder -->
+      <div class="bg-white p-4 rounded shadow">
+        <img src="images/placeholder.png" alt="Product" class="mb-4">
+        <h3 class="font-bold text-xl">Brownie</h3>
+        <p class="text-gray-700">Rich chocolate brownie.</p>
+        <p class="font-bold mt-2">KES 200</p>
+        <button class="mt-2 px-4 py-2 bg-black text-white rounded">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="bg-gray-200 p-12">
+    <h2 class="text-3xl font-bold mb-6">Upcoming Events</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-xl">DJ Night</h3>
+        <p class="text-gray-700">March 25th | Nairobi Club</p>
+        <button class="mt-2 px-4 py-2 bg-black text-white rounded">RSVP</button>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-xl">Pop-Up Launch</h3>
+        <p class="text-gray-700">April 5th | City Center</p>
+        <button class="mt-2 px-4 py-2 bg-black text-white rounded">RSVP</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="p-12">
+    <h2 class="text-3xl font-bold mb-6">Blog</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-xl">Recipe Ideas</h3>
+        <p class="text-gray-700">Delicious dessert recipes for your home.</p>
+        <button class="mt-2 px-4 py-2 bg-black text-white rounded">Read More</button>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-xl">Event Recap</h3>
+        <p class="text-gray-700">Highlights from our latest DJ night.</p>
+        <button class="mt-2 px-4 py-2 bg-black text-white rounded">Read More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-800 text-white p-12">
+    <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+      <input type="text" placeholder="Name" class="p-2 rounded text-black">
+      <input type="email" placeholder="Email" class="p-2 rounded text-black">
+      <textarea placeholder="Message" class="p-2 rounded text-black md:col-span-2"></textarea>
+      <button type="submit" class="px-6 py-2 bg-yellow-500 text-black font-bold rounded md:col-span-2">Send Message</button>
+    </form>
+    <p>WhatsApp: <a href="https://wa.me/254700000000" class="underline">Click to chat</a></p>
+    <p>Email: <a href="mailto:tne@example.com" class="underline">tne@example.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white p-4 text-center">
+    &copy; 2026 TNE. All rights reserved.
+  </footer>
+
+</body>
+</html>
